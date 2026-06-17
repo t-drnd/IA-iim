@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+training_data/
+gesture_model.pth
+eval_report.png
+.env

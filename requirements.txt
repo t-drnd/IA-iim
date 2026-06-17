@@ -1,0 +1,6 @@
+flask>=3.0
+flask-socketio>=5.3
+torch>=2.0
+torchvision>=0.15
+Pillow>=10.0
+numpy>=1.24
